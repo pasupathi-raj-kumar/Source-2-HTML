@@ -1,0 +1,35 @@
+.reserved_key1 {
+	color: rgb(30, 21, 207);
+}
+
+.reserved_key2 {
+	color: burlywood;
+}
+
+.reserved_key3 {
+	color: rgb(233, 141, 181);
+}
+
+.comment {
+	color: rgb(3, 118, 63);
+}
+
+.preprocess_dir {
+	color: grey;
+}
+
+.header_file {
+	color: brown;
+}
+
+.string {
+	color: brown;
+}
+
+.numeric_constant {
+	color: rgb(5, 111, 51);
+}
+
+.ascii_char {
+	color: firebrick;
+}

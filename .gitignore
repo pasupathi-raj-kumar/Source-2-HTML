@@ -1,0 +1,11 @@
+# Compiled binary
+a.exe
+*.exe
+*.o
+
+# Generated output HTML files (runtime output)
+default.html
+test_output.html
+
+# Testing folder
+Testing file/
